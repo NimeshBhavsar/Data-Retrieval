@@ -1,0 +1,397 @@
+{
+  "database": "AIR_DB",
+  "exported_at": "2026-06-04T16:59:41.939855",
+  "tables": {
+    "products": {
+      "source_file": "data/products.xlsx",
+      "row_count": 134,
+      "columns": [
+        {
+          "name": "sku_id",
+          "type": "VARCHAR(50)",
+          "pk": true,
+          "nullable": false,
+          "pos": 1
+        },
+        {
+          "name": "ean",
+          "type": "BIGINT",
+          "pk": false,
+          "nullable": true,
+          "pos": 2
+        },
+        {
+          "name": "brand",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 3
+        },
+        {
+          "name": "manufacturer",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 4
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 5
+        },
+        {
+          "name": "subcategory",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 6
+        },
+        {
+          "name": "price_tier",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 7
+        },
+        {
+          "name": "pack_description",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 8
+        },
+        {
+          "name": "pack_liters",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 9
+        },
+        {
+          "name": "list_price_eur",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 10
+        },
+        {
+          "name": "launch_year",
+          "type": "INTEGER",
+          "pk": false,
+          "nullable": true,
+          "pos": 11
+        },
+        {
+          "name": "is_private_label",
+          "type": "BOOLEAN",
+          "pk": false,
+          "nullable": true,
+          "pos": 12
+        },
+        {
+          "name": "is_diet",
+          "type": "BOOLEAN",
+          "pk": false,
+          "nullable": true,
+          "pos": 13
+        }
+      ]
+    },
+    "retailers": {
+      "source_file": "data/retailers.xlsx",
+      "row_count": 41,
+      "columns": [
+        {
+          "name": "retailer_id",
+          "type": "VARCHAR(50)",
+          "pk": true,
+          "nullable": false,
+          "pos": 1
+        },
+        {
+          "name": "chain",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 2
+        },
+        {
+          "name": "banner_group",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 3
+        },
+        {
+          "name": "channel",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 4
+        },
+        {
+          "name": "store_format",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 5
+        },
+        {
+          "name": "region",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 6
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 7
+        },
+        {
+          "name": "urbanicity",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 8
+        },
+        {
+          "name": "n_stores_in_panel",
+          "type": "INTEGER",
+          "pk": false,
+          "nullable": true,
+          "pos": 9
+        },
+        {
+          "name": "panel_weight_stores",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 10
+        }
+      ]
+    },
+    "sales_panel": {
+      "source_file": "data/sales_panel.xlsx",
+      "row_count": 18214,
+      "columns": [
+        {
+          "name": "period_code",
+          "type": "VARCHAR(50)",
+          "pk": false,
+          "nullable": true,
+          "pos": 1
+        },
+        {
+          "name": "period_label",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 2
+        },
+        {
+          "name": "period_type",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 3
+        },
+        {
+          "name": "retailer_id",
+          "type": "VARCHAR(50)",
+          "pk": false,
+          "nullable": true,
+          "pos": 4
+        },
+        {
+          "name": "sku_id",
+          "type": "VARCHAR(50)",
+          "pk": false,
+          "nullable": true,
+          "pos": 5
+        },
+        {
+          "name": "revenue_eur",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 6
+        },
+        {
+          "name": "volume_liters",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 7
+        },
+        {
+          "name": "units_sold",
+          "type": "INTEGER",
+          "pk": false,
+          "nullable": true,
+          "pos": 8
+        },
+        {
+          "name": "avg_price_per_liter",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 9
+        },
+        {
+          "name": "acv_distribution_pct",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 10
+        },
+        {
+          "name": "tdp_weighted_distribution",
+          "type": "TEXT",
+          "pk": false,
+          "nullable": true,
+          "pos": 11
+        },
+        {
+          "name": "promo_revenue_eur",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 12
+        },
+        {
+          "name": "promo_share_pct",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 13
+        },
+        {
+          "name": "promo_lift_pct",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 14
+        },
+        {
+          "name": "buyer_households",
+          "type": "INTEGER",
+          "pk": false,
+          "nullable": true,
+          "pos": 15
+        },
+        {
+          "name": "purchase_frequency",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 16
+        },
+        {
+          "name": "avg_basket_eur",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 17
+        },
+        {
+          "name": "units_per_trip",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 18
+        },
+        {
+          "name": "new_buyer_pct",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 19
+        },
+        {
+          "name": "repeat_buyer_pct",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 20
+        },
+        {
+          "name": "sov_brand_switching_pct",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 21
+        },
+        {
+          "name": "sov_new_buyers_pct",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 22
+        },
+        {
+          "name": "sov_increased_frequency_pct",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 23
+        },
+        {
+          "name": "cross_shop_index",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 24
+        },
+        {
+          "name": "promo_sensitivity_index",
+          "type": "DOUBLE PRECISION",
+          "pk": false,
+          "nullable": true,
+          "pos": 25
+        },
+        {
+          "name": "dominant_occasion",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 26
+        },
+        {
+          "name": "dominant_buyer_age_band",
+          "type": "TEXT",
+          "pk": false,
+          "nullable": true,
+          "pos": 27
+        },
+        {
+          "name": "dominant_buyer_income_tier",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "nullable": true,
+          "pos": 28
+        }
+      ]
+    }
+  },
+  "foreign_keys": [
+    {
+      "name": "fk_sales_panel_sku_id_products",
+      "from_table": "sales_panel",
+      "from_col": "sku_id",
+      "to_table": "products",
+      "to_col": "sku_id"
+    },
+    {
+      "name": "fk_sales_panel_retailer_id_retailers",
+      "from_table": "sales_panel",
+      "from_col": "retailer_id",
+      "to_table": "retailers",
+      "to_col": "retailer_id"
+    }
+  ]
+}
